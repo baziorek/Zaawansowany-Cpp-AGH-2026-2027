@@ -1,0 +1,14 @@
+[project]
+name = "lab"
+version = "0.1.0"
+description = "Materiały, ćwiczenia i quiz o literałach w C++: wbudowane, surowe i definiowane przez użytkownika."
+readme = "README.md"
+authors = [
+    { name = "Tomasz Idźkowski" },
+    { name = "Kacper Kobieluch" },
+    { name = "Maksymilian Koleśniak" },
+]
+requires-python = ">=3.10"
+dependencies = [
+    "ipykernel>=7.3.0",
+]
