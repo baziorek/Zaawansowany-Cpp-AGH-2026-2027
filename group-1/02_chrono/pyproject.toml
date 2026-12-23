@@ -1,0 +1,14 @@
+[project]
+name = "lab"
+version = "0.1.0"
+description = "Laboratorium o mierzeniu i reprezentowaniu czasu w C++ z biblioteką std::chrono: durations, zegary, punkty w czasie, kalendarz i strefy czasowe."
+readme = "README.md"
+authors = [
+    { name = "Tomasz Idźkowski" },
+    { name = "Kacper Kobieluch" },
+    { name = "Maksymilian Koleśniak" },
+]
+requires-python = ">=3.10"
+dependencies = [
+    "ipykernel>=7.3.0",
+]
